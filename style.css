@@ -1,0 +1,51 @@
+
+body {
+    font-family: Arial;
+}
+
+h2 {
+    text-align: center;
+}
+
+.block {
+    background-color: lavender;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+.inline {
+    background-color: lightgreen;
+    padding: 10px;
+    border: 1px solid black;
+    margin-top: 10px;
+}
+
+.inlineblock {
+    background-color: pink;
+    padding: 10px;
+    border: 1px solid black;
+    margin-top: 10px;
+}
+
+span {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+    margin: 3px;
+}
+
+.block span {
+    display: block;
+    width: 100px;
+    height: 20px;
+}
+
+.inline span {
+    display: inline;
+}
+
+.inlineblock span {
+    display: inline-block;
+    width: 100px;
+    height: 20px;
+}

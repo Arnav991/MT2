@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Menu Styles</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .block {
+            background-color: lavender;
+            padding: 10px;
+            border: 1px solid black;
+        }
+
+        .inline {
+            background-color: lightgreen;
+            padding: 10px;
+            border: 1px solid black;
+            margin-top: 10px;
+        }
+
+        .inlineblock {
+            background-color: pink;
+            padding: 10px;
+            border: 1px solid black;
+            margin-top: 10px;
+        }
+
+        span {
+            background-color: navy;
+            color: white;
+            padding: 10px;
+            margin: 3px;
+        }
+
+        .block span {
+            display: block;
+            width: 100px;
+            height: 20px;
+        }
+
+        .inline span {
+            display: inline;
+        }
+
+        .inlineblock span {
+            display: inline-block;
+            width: 100px;
+            height: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Website Menu Styles</h2>
+
+    <div class="block">
+        <h4>Display: Block</h4>
+        <span>Home</span>
+        <span>About</span>
+        <span>Contact</span>
+        <p>Items appear one below another.</p>
+    </div>
+
+    <div class="inline">
+        <h4>Display: Inline</h4>
+        <span>Home</span>
+        <span>About</span>
+        <span>Contact</span>
+        <p>Items appear in one line.</p>
+    </div>
+
+    <div class="inlineblock">
+        <h4>Display: Inline-block</h4>
+        <span>Home</span>
+        <span>About</span>
+        <span>Contact</span>
+        <p>Items appear in one line with equal size.</p>
+    </div>
+
+</body>
+</html>
